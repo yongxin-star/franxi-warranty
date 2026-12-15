@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Official Warranty Coverage | FRANXI Support</title>
+  <meta name="description" content="FRANXI official warranty coverage, troubleshooting guide, vehicle compatibility check and customer support.">
+  <link rel="icon" href="assets/franxi-logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="FRANXI home">
+        <img src="assets/franxi-logo.png" alt="FRANXI" class="brand-logo">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#troubleshooting">Troubleshooting</a>
+        <a href="#warranty">Warranty Policy</a>
+        <a href="#compatibility">Compatibility</a>
+        <a href="index-zh.html" class="lang-switch" lang="zh-CN">中文</a>
+        <a href="#contact" class="nav-cta">Contact Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <h1 id="hero-title">OFFICIAL WARRANTY<br><span>COVERAGE</span></h1>
+        <span class="hero-mark" aria-hidden="true"></span>
+        <p>FRANXI provides limited warranty coverage to the original purchaser of eligible products bought from FRANXI.com or an authorized reseller.</p>
+        <p class="hero-email">Support Email: <button type="button" class="inline-email inline-email--hero" data-copy-email>support@franxi.net</button></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#compatibility">Check Compatibility</a>
+          <a class="btn btn-primary" href="#troubleshooting">Troubleshooting</a>
+          <a class="btn btn-primary" href="#contact">Get Support</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- ============ TRUST STRIP ============ -->
+      <section class="trust-strip" aria-label="FRANXI support promises">
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><h3>Quality You Can Trust</h3><p>Reliable lighting built to last and backed by our commitment.</p></div>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13a8 8 0 1 1 2.3 5.7L4 21l1.3-3.6A8 8 0 0 1 4 13Z"/><path d="M9 12h6M9 9h6"/></svg>
+          <div><h3>Hassle-Free Support</h3><p>Fast, friendly assistance to resolve your issues.</p></div>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="M12 7v5M12 16h.01"/></svg>
+          <div><h3>Limited Warranty</h3><p>Coverage for eligible products under our warranty policy.</p></div>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/><path d="m9 15-1 5 4-2 4 2-1-5"/></svg>
+          <div><h3>Customer First</h3><p>Your satisfaction drives everything we do.</p></div>
+        </div>
+      </section>
+
+      <!-- ============ COMPATIBILITY ============ -->
+      <section class="section compatibility-section" id="compatibility" aria-labelledby="compat-title">
+        <div class="ymm-band">
+          <div class="container ymm-inner">
+            <div class="ymm-title">Select Your Vehicle</div>
+            <div class="ymm-row">
+              <select id="cYear" aria-label="Year"><option value="">Select Year</option></select>
+              <select id="cMake" aria-label="Make"><option value="">Select Make</option></select>
+              <select id="cModel" aria-label="Model"><option value="">Select Model</option></select>
+              <select id="cBeam" aria-label="Bulb Function">
+                <option value="">All Functions</option>
+                <option value="low">Low Beam</option>
+                <option value="high">High Beam</option>
+              </select>
+              <select id="cTrim" aria-label="Trim" hidden><option value="">All trims</option></select>
+              <button type="button" class="ymm-btn" id="ymmFind">Search</button>
+            </div>
+            <div class="ymm-meta"><span id="compatCount"></span><button type="button" class="ymm-clear" id="ymmClear">Clear</button></div>
+          </div>
+        </div>
+        <div class="container compat-section-body">
+          <div class="section-head">
+            <h2 id="compat-title" class="section-title">FIND YOUR FITMENT</h2>
+            <p class="section-lead">Pick your year, make and model — we show the OE bulb type for each beam and the matching FRANXI product. If your vehicle left the factory with HID or LED headlights, we tell you that too.</p>
+          </div>
+          <div class="panel compat-panel">
+            <div class="compat-result" id="compatResult"></div>
+          </div>
+          <p class="compat-note">All fitment entries listed here are direct replacements. Please verify your OE bulb type before ordering. If your vehicle isn't listed, email your model, year and OE bulb to <button type="button" class="inline-email" data-copy-email>support@franxi.net</button>.</p>
+        </div>
+      </section>
+
+      <!-- ============ WARRANTY SUMMARY ============ -->
+      <section class="section warranty-summary" id="warranty" aria-label="Warranty summary">
+        <div class="summary-grid">
+          <article class="summary-card summary-card--dark">
+            <div class="year-badge" aria-hidden="true">2<span>YEAR</span></div>
+            <div>
+              <h2>WARRANTY PERIOD</h2>
+              <p>Eligible FRANXI products purchased from FRANXI.com or an authorized reseller are covered by a <strong>2-year warranty</strong> from the original purchase date.</p>
+            </div>
+          </article>
+          <article class="summary-card summary-card--light">
+            <div class="cover-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/><circle cx="12" cy="12" r="10" opacity=".35"/></svg>
+            </div>
+            <div>
+              <h2>WHAT'S COVERED</h2>
+              <p>Products purchased through official FRANXI channels or Amazon are covered within the warranty period.</p>
+              <p class="summary-contact">Need help? <button type="button" class="inline-email" data-copy-email>support@franxi.net</button></p>
+              <a class="summary-trouble" href="#troubleshooting">Troubleshooting <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ TROUBLESHOOTING ============ -->
+      <section class="section" id="troubleshooting" aria-labelledby="troubleshooting-title">
+        <div class="section-head">
+          <h2 id="troubleshooting-title" class="section-title">TROUBLESHOOTING</h2>
+          <p class="section-lead">Most installation issues can be solved in minutes. Pick a symptom below and follow the quick checks before submitting a warranty claim.</p>
+        </div>
+
+        <div class="trouble-layout">
+          <div class="accordion" data-accordion="trouble">
+            <div class="accordion-item is-open">
+              <button class="accordion-q" type="button" aria-expanded="true"><span class="q-num">01</span><span class="q-text">Light does not turn on</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>Check that the connector is fully seated and the vehicle ignition is ON. Test the light on a known working circuit. If it still does not power on, contact our support team with your order number.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">02</span><span class="q-text">Light flickers or flashes</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>Flickering is often caused by a PWM or CAN bus system. Install a compatible decoder or anti-flicker harness, then re-test. Avoid touching the LED chips with bare hands.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">03</span><span class="q-text">Dashboard shows an error code</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>Some vehicles monitor bulb resistance and report a "bulb out" warning. A CAN bus decoder or resistor kit is usually required. Scan the code and send it to support if the warning persists.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">04</span><span class="q-text">Beam pattern looks wrong</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>Confirm the bulb orientation and that the lamp housing is clean. Low beam and high beam bulbs are not interchangeable. Re-seat the bulb, then check the beam cutoff on a flat wall.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">05</span><span class="q-text">One side works, the other doesn't</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>Swap the two bulbs from left to right. If the fault follows the bulb, the bulb is likely defective. If it stays on the same side, inspect the vehicle socket, wiring and fuse.</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">06</span><span class="q-text">Product seems to overheat</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>Make sure the heatsink has clearance and the dust cover is not trapping heat. Do not run the lights with the engine off for long periods. Stop use immediately if the housing melts or smells burned.</p></div>
+            </div>
+          </div>
+
+          <aside class="quick-card">
+            <h3>BEFORE YOU CONTACT US</h3>
+            <ol class="quick-steps">
+              <li><span>1</span><p>Have your order number ready.</p></li>
+              <li><span>2</span><p>Describe the issue.</p></li>
+              <li><span>3</span><p>Provide the required model.</p></li>
+              <li><span>4</span><p>Photos or videos are helpful, but not required.</p></li>
+            </ol>
+            <div class="quick-email">
+              <span class="quick-email-label">Support Email</span>
+              <button type="button" class="quick-email-address" data-copy-email>support@franxi.net</button>
+              <button class="quick-copy" type="button" data-copy-email>Copy</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ============ PURCHASE CHANNEL ============ -->
+      <section class="section panel" aria-labelledby="channel-title">
+        <h2 id="channel-title" class="section-title">RECOMMENDED PURCHASE CHANNEL</h2>
+        <p class="panel-lead">For the best possible support experience, we strongly recommend purchasing FRANXI products through our Amazon store or an authorized reseller. This ensures authentic products, valid warranty coverage and faster support.</p>
+        <div class="channel-grid">
+          <a class="channel-item channel-item--link" href="https://www.amazon.com/dp/B0D5CZTJ6J" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 11h10L19 7H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+            <h3>Amazon</h3><p>Buy on Amazon for authentic products and full warranty support.</p>
+          </a>
+          <article class="channel-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg>
+            <h3>Authorized Resellers</h3><p>Buy from our authorized resellers to ensure authenticity and warranty eligibility.</p>
+          </article>
+          <article class="channel-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <h3>Secure &amp; Reliable</h3><p>Official channels guarantee secure transactions and quality assurance.</p>
+          </article>
+          <article class="channel-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <h3>Need Help?</h3><p>Contact our support team at <button type="button" class="inline-email" data-copy-email>support@franxi.net</button> for any questions.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ WARRANTY FAQ ============ -->
+      <section class="section panel faq-panel" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="section-title">FREQUENTLY ASKED QUESTIONS (FAQ)</h2>
+        <div class="faq-layout">
+          <div class="faq-list" data-accordion="faq">
+            <button class="faq-q is-active" type="button" aria-expanded="true"><span>01</span><span>How do I request warranty service?</span><i aria-hidden="true"></i></button>
+            <button class="faq-q" type="button" aria-expanded="false"><span>02</span><span>What happens after a warranty claim is approved?</span><i aria-hidden="true"></i></button>
+            <button class="faq-q" type="button" aria-expanded="false"><span>03</span><span>Will the warranty be renewed if my product is replaced?</span><i aria-hidden="true"></i></button>
+          </div>
+          <div class="faq-answers">
+            <div class="faq-answer is-active">
+              <p>To start a warranty claim, email <button type="button" class="inline-email" data-copy-email>support@franxi.net</button> or use the contact form on this page. Please include:</p>
+              <ul class="faq-cols">
+                <li>Your order number</li>
+                <li>A description of the issue</li>
+                <li>The required bulb model</li>
+                <li>Photos or videos if available — helpful but not required</li>
+              </ul>
+              <p>We will reply within <strong>1 business day</strong> with next steps and return instructions if needed.</p>
+            </div>
+            <div class="faq-answer">
+              <p>Once your warranty claim is approved, we will ship a replacement product or decoder right away — please wait for delivery. FRANXI will replace the defective product with an identical item. If the defective product is no longer available, we will replace it with a product of comparable value and performance.</p>
+            </div>
+            <div class="faq-answer">
+              <p>The warranty continues from the date of your original purchase and is <strong>not renewed</strong> after a replacement is provided.</p>
+            </div>
+          </div>
+        </div>
+        <div class="warranty-note">
+          <p>We are dedicated to ensuring your satisfaction. If you have any questions or require assistance, please contact us at <button type="button" class="inline-email" data-copy-email>support@franxi.net</button>.</p>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT / EMAIL ============ -->
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="section-head">
+          <h2 id="contact-title" class="section-title">CONTACT US</h2>
+          <p class="section-lead">Need help with an order, installation or warranty claim? Send us a message — we usually reply within 24 hours.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="email-card">
+            <div class="email-card__main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <h3>EMAIL US</h3>
+              <button type="button" class="email-address" id="supportEmail" data-copy-email>support@franxi.net</button>
+              <button class="copy-btn" type="button" id="copyEmail" data-copy-email>Copy Email Address</button>
+            </div>
+            <div class="email-meta">
+              <p><strong>Response Time</strong> Typically within 24 hours</p>
+              <p><strong>Warranty Claims</strong> Include your order number and a photo of the issue</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SUPPORT CTA ============ -->
+      <section class="support-cta" aria-label="Still have questions">
+        <div class="support-cta__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        </div>
+        <div class="support-cta__copy">
+          <h2>Still Have Questions?</h2>
+          <p>Our support team is here to help with your warranty, compatibility or product questions.</p>
+          <a class="btn btn-primary" href="mailto:support@franxi.net?subject=FRANXI%20Support%20Request">Contact Support</a>
+        </div>
+        <div class="support-cta__meta">
+          <p><span>Email</span><button type="button" class="inline-email" data-copy-email>support@franxi.net</button></p>
+          <p><span>Response</span>Within 24 hours</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-newsletter">
+      <div><h3>STAY IN THE LOOP</h3><p>Get product news, installation tips and support updates from FRANXI.</p></div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="assets/franxi-logo-white.png" alt="FRANXI" class="footer-logo">
+        <p>Light the road with confidence. FRANXI lighting is built for performance, reliability and every mile ahead.</p>
+      </div>
+      <div class="footer-col"><h4>Support</h4><a href="#troubleshooting">Troubleshooting</a><a href="#warranty">Warranty Policy</a><a href="#compatibility">Compatibility</a><a href="#contact">Contact Us</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="#troubleshooting">Installation Tips</a><a href="#warranty">FAQ</a><a href="#contact">Order Support</a><a href="#contact">Warranty Claims</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="#warranty">Warranty Policy</a><a href="#top">Privacy Policy</a><a href="#top">Terms of Service</a><a href="#top">Returns</a></div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="year">2026</span> FRANXI. All rights reserved.</p><p>Designed for FRANXI Support</p></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/compat-data.js"></script>
+  <script src="compat.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

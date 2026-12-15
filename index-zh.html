@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>官方保修服务 | FRANXI 售后支持</title>
+  <meta name="description" content="FRANXI 官方保修政策、故障排查指南、车型兼容查询与客户服务。">
+  <link rel="icon" href="assets/franxi-logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="FRANXI 首页">
+        <img src="assets/franxi-logo.png" alt="FRANXI" class="brand-logo">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="主导航">
+        <a href="#troubleshooting">故障排查</a>
+        <a href="#warranty">保修政策</a>
+        <a href="#compatibility">兼容查询</a>
+        <a href="index.html" class="lang-switch" lang="en">EN</a>
+        <a href="#contact" class="nav-cta">联系客服</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <h1 id="hero-title">官方保修<br><span>服务保障</span></h1>
+        <span class="hero-mark" aria-hidden="true"></span>
+        <p>FRANXI 对从 FRANXI.com 官网或授权经销商购买符合条件产品的原始购买者提供有限保修服务。</p>
+        <p class="hero-email">售后邮箱：<button type="button" class="inline-email inline-email--hero" data-copy-email>support@franxi.net</button></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#compatibility">查询兼容性</a>
+          <a class="btn btn-primary" href="#troubleshooting">故障排查</a>
+          <a class="btn btn-primary" href="#contact">获取支持</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- ============ TRUST STRIP ============ -->
+      <section class="trust-strip" aria-label="FRANXI 服务承诺">
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><h3>值得信赖的品质</h3><p>可靠的车灯产品，经久耐用，品质有保障。</p></div>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13a8 8 0 1 1 2.3 5.7L4 21l1.3-3.6A8 8 0 0 1 4 13Z"/><path d="M9 12h6M9 9h6"/></svg>
+          <div><h3>无忧售后支持</h3><p>快速、友好的协助，帮您解决问题。</p></div>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="M12 7v5M12 16h.01"/></svg>
+          <div><h3>有限保修</h3><p>符合保修政策条件的产品可获得保障。</p></div>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/><path d="m9 15-1 5 4-2 4 2-1-5"/></svg>
+          <div><h3>客户至上</h3><p>您的满意是我们一切工作的出发点。</p></div>
+        </div>
+      </section>
+
+      <!-- ============ COMPATIBILITY ============ -->
+      <section class="section compatibility-section" id="compatibility" aria-labelledby="compat-title">
+        <div class="ymm-band">
+          <div class="container ymm-inner">
+            <div class="ymm-title">选择您的车辆</div>
+            <div class="ymm-row">
+              <select id="cYear" aria-label="年份"><option value="">选择年份</option></select>
+              <select id="cMake" aria-label="品牌"><option value="">选择品牌</option></select>
+              <select id="cModel" aria-label="车型"><option value="">选择车型</option></select>
+              <select id="cBeam" aria-label="灯位">
+                <option value="">全部灯位</option>
+                <option value="low">近光灯</option>
+                <option value="high">远光灯</option>
+              </select>
+              <select id="cTrim" aria-label="配置" hidden><option value="">全部配置</option></select>
+              <button type="button" class="ymm-btn" id="ymmFind">查询</button>
+            </div>
+            <div class="ymm-meta"><span id="compatCount"></span><button type="button" class="ymm-clear" id="ymmClear">清除</button></div>
+          </div>
+        </div>
+        <div class="container compat-section-body">
+          <div class="section-head">
+            <h2 id="compat-title" class="section-title">车型适配查询</h2>
+            <p class="section-lead">选择年份、品牌和车型，我们会列出每个灯位的原厂灯泡型号及对应的 FRANXI 产品。如果车辆原厂为 HID 或 LED 大灯，我们也会明确提示。</p>
+          </div>
+          <div class="panel compat-panel">
+            <div class="compat-result" id="compatResult"></div>
+          </div>
+          <p class="compat-note">下列车型均可直接替换安装。下单前请核对原厂灯泡型号。若您的车型不在列表中，请将车型、年份和原厂灯泡型号发送至 <button type="button" class="inline-email" data-copy-email>support@franxi.net</button>。</p>
+        </div>
+      </section>
+
+      <!-- ============ WARRANTY SUMMARY ============ -->
+      <section class="section warranty-summary" id="warranty" aria-label="保修摘要">
+        <div class="summary-grid">
+          <article class="summary-card summary-card--dark">
+            <div class="year-badge" aria-hidden="true">2<span>年保修</span></div>
+            <div>
+              <h2>保修期限</h2>
+              <p>从 FRANXI.com 官网或授权经销商购买符合条件的产品，自原始购买日期起享有 <strong>2 年保修</strong>。</p>
+            </div>
+          </article>
+          <article class="summary-card summary-card--light">
+            <div class="cover-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/><circle cx="12" cy="12" r="10" opacity=".35"/></svg>
+            </div>
+            <div>
+              <h2>保修范围</h2>
+              <p>通过官方渠道或亚马逊购买的产品，在保修期内均可享受保修服务。</p>
+              <p class="summary-contact">需要帮助？<button type="button" class="inline-email" data-copy-email>support@franxi.net</button></p>
+              <a class="summary-trouble" href="#troubleshooting">查看故障排查 <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ TROUBLESHOOTING ============ -->
+      <section class="section" id="troubleshooting" aria-labelledby="troubleshooting-title">
+        <div class="section-head">
+          <h2 id="troubleshooting-title" class="section-title">故障排查</h2>
+          <p class="section-lead">大多数安装问题几分钟内就能解决。选择下方故障现象，在提交保修申请前先完成快速自查。</p>
+        </div>
+
+        <div class="trouble-layout">
+          <div class="accordion" data-accordion="trouble">
+            <div class="accordion-item is-open">
+              <button class="accordion-q" type="button" aria-expanded="true"><span class="q-num">01</span><span class="q-text">车灯不亮</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>请检查接头是否完全插紧、车辆点火开关是否处于 ON 位置，并在已知正常的电路上测试车灯。若仍无法点亮，请联系客服并提供订单号。</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">02</span><span class="q-text">车灯闪烁或频闪</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>频闪通常由 PWM 或 CAN 总线系统引起。请安装兼容的解码器或防频闪线束后重新测试，请勿裸手触摸 LED 芯片。</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">03</span><span class="q-text">仪表盘显示故障码</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>部分车辆会监测灯泡电阻并提示“灯泡故障”警告，通常需要加装 CAN 总线解码器或电阻。若警告持续存在，请读取故障码并发送给客服。</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">04</span><span class="q-text">灯光光型异常</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>请确认灯泡安装方向，并检查灯罩是否清洁。近光灯与远光灯灯泡不可互换；重新安装灯泡后，可在平整墙面检查切割线。</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">05</span><span class="q-text">一侧亮、另一侧不亮</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>将左右两侧灯泡对调测试。若故障随灯泡转移，则灯泡可能已损坏；若故障仍在同侧，请检查车辆灯座、线路和保险丝。</p></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-q" type="button" aria-expanded="false"><span class="q-num">06</span><span class="q-text">产品疑似过热</span><span class="q-mark" aria-hidden="true"></span></button>
+              <div class="accordion-a"><p>请确保散热器周围有足够空间，防尘罩不会积热。请勿在发动机长时间熄火状态下点灯；如灯壳熔化或出现焦糊味，请立即停止使用。</p></div>
+            </div>
+          </div>
+
+          <aside class="quick-card">
+            <h3>联系客服前请先确认</h3>
+            <ol class="quick-steps">
+              <li><span>1</span><p>准备好订单号。</p></li>
+              <li><span>2</span><p>描述故障问题。</p></li>
+              <li><span>3</span><p>提供所需型号。</p></li>
+              <li><span>4</span><p>如果有图片或者视频的话更好，没有也没关系。</p></li>
+            </ol>
+            <div class="quick-email">
+              <span class="quick-email-label">售后邮箱</span>
+              <button type="button" class="quick-email-address" data-copy-email>support@franxi.net</button>
+              <button class="quick-copy" type="button" data-copy-email>复制</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ============ PURCHASE CHANNEL ============ -->
+      <section class="section panel" aria-labelledby="channel-title">
+        <h2 id="channel-title" class="section-title">推荐购买渠道</h2>
+        <p class="panel-lead">为获得更好的售后体验，强烈建议通过亚马逊店铺或授权经销商购买 FRANXI 产品，以确保正品、有效保修和更快的支持响应。</p>
+        <div class="channel-grid">
+          <a class="channel-item channel-item--link" href="https://www.amazon.com/dp/B0D5CZTJ6J" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 11h10L19 7H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+            <h3>亚马逊购买</h3><p>在亚马逊购买，确保正品并享受完整保修服务。</p>
+          </a>
+          <article class="channel-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg>
+            <h3>授权经销商</h3><p>从授权经销商处购买，确保产品正品及保修资格。</p>
+          </article>
+          <article class="channel-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <h3>安全可靠</h3><p>官方渠道保障交易安全与品质。</p>
+          </article>
+          <article class="channel-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <h3>需要帮助？</h3><p>如有任何问题，请发送邮件至 <button type="button" class="inline-email" data-copy-email>support@franxi.net</button> 联系客服。</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ WARRANTY FAQ ============ -->
+      <section class="section panel faq-panel" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="section-title">常见问题（FAQ）</h2>
+        <div class="faq-layout">
+          <div class="faq-list" data-accordion="faq">
+            <button class="faq-q is-active" type="button" aria-expanded="true"><span>01</span><span>如何申请保修？</span><i aria-hidden="true"></i></button>
+            <button class="faq-q" type="button" aria-expanded="false"><span>02</span><span>保修申请通过后会怎么处理？</span><i aria-hidden="true"></i></button>
+            <button class="faq-q" type="button" aria-expanded="false"><span>03</span><span>产品换新后保修期会重新计算吗？</span><i aria-hidden="true"></i></button>
+          </div>
+          <div class="faq-answers">
+            <div class="faq-answer is-active">
+              <p>如需申请保修，请发送邮件至 <button type="button" class="inline-email" data-copy-email>support@franxi.net</button>，或使用本页联系表单，并提供：</p>
+              <ul class="faq-cols">
+                <li>订单号</li>
+                <li>故障问题描述</li>
+                <li>所需灯泡型号</li>
+                <li>如有图片或视频请一并附上；没有也没关系</li>
+              </ul>
+              <p>我们会在 <strong>1 个工作日内</strong> 回复，并告知后续处理及寄回方式。</p>
+            </div>
+            <div class="faq-answer">
+              <p>保修申请通过后，我们会立即给你发送新的产品或者解码器，请等待物流送达。FRANXI 将以同款产品更换故障品；若故障品已停售，我们将以同等价值与性能的产品替换。</p>
+            </div>
+            <div class="faq-answer">
+              <p>保修期自原始购买日期起计算，换新后<strong>不会重新计算</strong>。</p>
+            </div>
+          </div>
+        </div>
+        <div class="warranty-note">
+          <p>我们致力于让您满意。如有任何问题或需要协助，请通过 <button type="button" class="inline-email" data-copy-email>support@franxi.net</button> 联系我们。</p>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT / EMAIL ============ -->
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="section-head">
+          <h2 id="contact-title" class="section-title">联系我们</h2>
+          <p class="section-lead">订单、安装或保修申请需要帮助？请发邮件给我们，通常在 24 小时内回复。</p>
+        </div>
+        <div class="contact-grid">
+          <div class="email-card">
+            <div class="email-card__main">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <h3>邮件联系我们</h3>
+              <button type="button" class="email-address" id="supportEmail" data-copy-email>support@franxi.net</button>
+              <button class="copy-btn" type="button" id="copyEmail" data-copy-email>复制邮箱地址</button>
+            </div>
+            <div class="email-meta">
+              <p><strong>回复时效</strong> 通常 24 小时内</p>
+              <p><strong>保修申请</strong> 请附上订单号及问题照片</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SUPPORT CTA ============ -->
+      <section class="support-cta" aria-label="还有其他问题">
+        <div class="support-cta__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        </div>
+        <div class="support-cta__copy">
+          <h2>还有其他问题？</h2>
+          <p>我们的客服团队随时为您解答保修、兼容性或产品相关问题。</p>
+          <a class="btn btn-primary" href="mailto:support@franxi.net?subject=FRANXI%20%E5%AE%A2%E6%9C%8D%E5%92%A8%E8%AF%A2">联系客服</a>
+        </div>
+        <div class="support-cta__meta">
+          <p><span>邮箱</span><button type="button" class="inline-email" data-copy-email>support@franxi.net</button></p>
+          <p><span>回复时效</span>24 小时内</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-newsletter">
+      <div><h3>订阅最新动态</h3><p>获取 FRANXI 产品资讯、安装技巧和售后更新。</p></div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="您的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit">订阅</button>
+      </form>
+    </div>
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="assets/franxi-logo-white.png" alt="FRANXI" class="footer-logo">
+        <p>照亮前路，安心出行。FRANXI 车灯以性能、可靠性和每一英里为设计目标。</p>
+      </div>
+      <div class="footer-col"><h4>客户支持</h4><a href="#troubleshooting">故障排查</a><a href="#warranty">保修政策</a><a href="#compatibility">兼容查询</a><a href="#contact">联系我们</a></div>
+      <div class="footer-col"><h4>相关资源</h4><a href="#troubleshooting">安装技巧</a><a href="#warranty">常见问题</a><a href="#contact">订单支持</a><a href="#contact">保修申请</a></div>
+      <div class="footer-col"><h4>法律条款</h4><a href="#warranty">保修政策</a><a href="#top">隐私政策</a><a href="#top">服务条款</a><a href="#top">退换货</a></div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="year">2026</span> FRANXI. 保留所有权利。</p><p>专为 FRANXI 售后服务设计</p></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/compat-data.js"></script>
+  <script src="compat.js"></script>
+  <script src="script-zh.js"></script>
+</body>
+</html>

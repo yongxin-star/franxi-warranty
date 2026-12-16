@@ -81,8 +81,9 @@
 
   /* ---------- Copy email ---------- */
   var email = "support@franxi.net";
-  var COPY_OK = "Email address copied";
-  var COPY_FAIL = "Copy failed — please select the address manually";
+  var pageLang = document.documentElement.lang || "en";
+  var COPY_OK = pageLang === "zh-CN" ? "邮箱地址已复制" : (pageLang.indexOf("es") === 0 ? "Correo electrónico copiado" : "Email address copied");
+  var COPY_FAIL = pageLang === "zh-CN" ? "复制失败，请手动选择地址" : (pageLang.indexOf("es") === 0 ? "No se pudo copiar: selecciona la dirección manualmente" : "Copy failed — please select the address manually");
   var copyButtons = document.querySelectorAll("[data-copy-email]");
   if (copyButtons.length) {
     function copyEmail() {

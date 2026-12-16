@@ -3,7 +3,9 @@
   "use strict";
 
   var RAW = window.FRANXI_COMPAT || [];
-  var zh = document.documentElement.lang === "zh-CN";
+  var lang = document.documentElement.lang || "en";
+  var zh = lang === "zh-CN";
+  var es = lang.indexOf("es") === 0;
   // [0 brand, 1 series, 2 submodel, 3 yearFrom, 4 yearTo, 5 lampType, 6 beam, 7 oem, 8 decoder]
   var DATA = RAW.map(function (r) {
     return {
@@ -28,6 +30,22 @@
     factoryHid: "原厂 <b>{text}</b> {kind} 大灯",
     noFitNote: "该车原厂配备 {kind} 大灯总成，替换灯泡无法直接替换原车灯泡。请邮件发送车型年份和大灯照片，我们确认是否有转接方案。",
     oeBulb: "原厂灯泡", oeBulbs: "原厂灯泡", highLow: "远近光一体",
+    hid: "HID", led: "LED", hidLed: "HID / LED"
+  } : es ? {
+    selectYear: "Seleccionar año", selectMake: "Seleccionar marca", selectModel: "Seleccionar modelo",
+    allFunctions: "Todas las funciones", lowBeam: "Luz de cruce", highBeam: "Luz de carretera", allTrims: "Todas las versiones",
+    search: "Buscar", clear: "Limpiar", updating: "Actualizando datos",
+    covered: "{n} modelos cubiertos", results: "{n} resultados", result: "{n} resultado",
+    selectPrompt: "Selecciona el año, la marca y el modelo para ver la bombilla compatible.",
+    noRecord: "No hay registro de compatibilidad para este vehículo. Envíanos la marca, el modelo y el año por correo y lo confirmaremos.",
+    fits: "Instalación directa", decoder: "Se recomienda decodificador",
+    factoryNote: "Algunas versiones son de fábrica con {kind}: confirma antes de comprar",
+    twoBulbs: "Este vehículo usa bombillas distintas para la luz de cruce y de carretera. Ambos tipos están disponibles.",
+    appliesTo: "Aplica a: ", notDropIn: "No es instalación directa",
+    factoryLed: "Faros <b>LED</b> de fábrica",
+    factoryHid: "Faros <b>{text}</b> {kind} de fábrica",
+    noFitNote: "Este vehículo salió de fábrica con faros {kind}, por lo que una bombilla de repuesto no puede sustituir directamente la original. Envíanos el año del vehículo y una foto del faro; confirmaremos si existe una solución con adaptador.",
+    oeBulb: "Bombilla original", oeBulbs: "Bombillas originales", highLow: "luz de cruce y carretera",
     hid: "HID", led: "LED", hidLed: "HID / LED"
   } : {
     selectYear: "Select Year", selectMake: "Select Make", selectModel: "Select Model",

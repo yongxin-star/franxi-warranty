@@ -68,38 +68,6 @@
         </div>
       </section>
 
-      <!-- ============ COMPATIBILITY ============ -->
-      <section class="section compatibility-section" id="compatibility" aria-labelledby="compat-title">
-        <div class="ymm-band">
-          <div class="container ymm-inner">
-            <div class="ymm-title">选择您的车辆</div>
-            <div class="ymm-row">
-              <select id="cYear" aria-label="年份"><option value="">选择年份</option></select>
-              <select id="cMake" aria-label="品牌"><option value="">选择品牌</option></select>
-              <select id="cModel" aria-label="车型"><option value="">选择车型</option></select>
-              <select id="cBeam" aria-label="灯位">
-                <option value="">全部灯位</option>
-                <option value="low">近光灯</option>
-                <option value="high">远光灯</option>
-              </select>
-              <select id="cTrim" aria-label="配置" hidden><option value="">全部配置</option></select>
-              <button type="button" class="ymm-btn" id="ymmFind">查询</button>
-            </div>
-            <div class="ymm-meta"><span id="compatCount"></span><button type="button" class="ymm-clear" id="ymmClear">清除</button></div>
-          </div>
-        </div>
-        <div class="container compat-section-body">
-          <div class="section-head">
-            <h2 id="compat-title" class="section-title">车型适配查询</h2>
-            <p class="section-lead">选择年份、品牌和车型，我们会列出每个灯位的原厂灯泡型号及对应的 FRANXI 产品。如果车辆原厂为 HID 或 LED 大灯，我们也会明确提示。</p>
-          </div>
-          <div class="panel compat-panel">
-            <div class="compat-result" id="compatResult"></div>
-          </div>
-          <p class="compat-note">下列车型均可直接替换安装。下单前请核对原厂灯泡型号。若您的车型不在列表中，请将车型、年份和原厂灯泡型号发送至 <button type="button" class="inline-email" data-copy-email>support@franxi.net</button>。</p>
-        </div>
-      </section>
-
       <!-- ============ TROUBLESHOOTING ============ -->
       <section class="section" id="troubleshooting" aria-labelledby="troubleshooting-title">
         <div class="section-head">
@@ -149,6 +117,38 @@
               <button class="quick-copy" type="button" data-copy-email>复制</button>
             </div>
           </aside>
+        </div>
+      </section>
+
+      <!-- ============ COMPATIBILITY ============ -->
+      <section class="section compatibility-section" id="compatibility" aria-labelledby="compat-title">
+        <div class="ymm-band">
+          <div class="container ymm-inner">
+            <div class="ymm-title">选择您的车辆</div>
+            <div class="ymm-row">
+              <select id="cYear" aria-label="年份"><option value="">选择年份</option></select>
+              <select id="cMake" aria-label="品牌"><option value="">选择品牌</option></select>
+              <select id="cModel" aria-label="车型"><option value="">选择车型</option></select>
+              <select id="cBeam" aria-label="灯位">
+                <option value="">全部灯位</option>
+                <option value="low">近光灯</option>
+                <option value="high">远光灯</option>
+              </select>
+              <select id="cTrim" aria-label="配置" hidden><option value="">全部配置</option></select>
+              <button type="button" class="ymm-btn" id="ymmFind">查询</button>
+            </div>
+            <div class="ymm-meta"><span id="compatCount"></span><button type="button" class="ymm-clear" id="ymmClear">清除</button></div>
+          </div>
+        </div>
+        <div class="container compat-section-body">
+          <div class="section-head">
+            <h2 id="compat-title" class="section-title">车型适配查询</h2>
+            <p class="section-lead">选择年份、品牌和车型，我们会列出每个灯位的原厂灯泡型号及对应的 FRANXI 产品。如果车辆原厂为 HID 或 LED 大灯，我们也会明确提示。</p>
+          </div>
+          <div class="panel compat-panel">
+            <div class="compat-result" id="compatResult"></div>
+          </div>
+          <p class="compat-note">下列车型均可直接替换安装。下单前请核对原厂灯泡型号。若您的车型不在列表中，请将车型、年份和原厂灯泡型号发送至 <button type="button" class="inline-email" data-copy-email>support@franxi.net</button>。</p>
         </div>
       </section>
 

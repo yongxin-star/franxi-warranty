@@ -180,6 +180,21 @@ h1, h2, h3, h4 { color: var(--ink); }
 .channel-item p { margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.55; }
 .channel-item a { color: var(--blue); font-weight: 600; }
 
+/* ---------- Amazon store CTA ---------- */
+.amazon-store-cta { display: flex; align-items: center; gap: 24px; margin-top: 26px; padding: 26px 30px; border: 1px solid #bfe3f7; border-radius: 12px; background: linear-gradient(180deg, var(--blue-soft), #fff); }
+.amazon-store-cta__icon { flex: 0 0 auto; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; background: var(--blue); color: #fff; }
+.amazon-store-cta__icon svg { width: 28px; height: 28px; }
+.amazon-store-cta__copy { flex: 1 1 auto; min-width: 0; }
+.amazon-store-cta__copy h3 { margin: 0 0 6px; font-size: 18px; font-weight: 700; }
+.amazon-store-cta__copy p { margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+.amazon-store-cta__btn { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 6px; background: var(--blue); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background .2s; }
+.amazon-store-cta__btn:hover { background: var(--blue-dark); }
+.amazon-store-cta__btn svg { width: 16px; height: 16px; }
+@media (max-width: 700px) {
+  .amazon-store-cta { flex-wrap: wrap; gap: 16px; padding: 22px; }
+  .amazon-store-cta__btn { width: 100%; justify-content: center; }
+}
+
 /* ---------- FAQ ---------- */
 .faq-layout { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); gap: 24px; align-items: start; }
 .faq-list { display: grid; gap: 8px; }

@@ -85,7 +85,7 @@ h1, h2, h3, h4 { color: var(--ink); }
 
 /* ---------- Trust strip ---------- */
 .trust-strip {
-  position: relative; z-index: 2; display: grid; grid-template-columns: repeat(4, minmax(0,1fr));
+  position: relative; z-index: 2; display: grid; grid-template-columns: repeat(2, minmax(0,1fr));
   margin-top: -42px; border: 1px solid var(--line); border-radius: 10px; background: #fff;
   box-shadow: 0 10px 28px rgba(12,24,40,.09); overflow: hidden;
 }
@@ -376,8 +376,6 @@ h1, h2, h3, h4 { color: var(--ink); }
 @media (max-width: 1024px) {
   .container { width: calc(100% - 48px); }
   .trust-strip { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .trust-item:nth-child(3) { border-left: 0; border-top: 1px solid var(--line); }
-  .trust-item:nth-child(4) { border-top: 1px solid var(--line); }
   .summary-grid, .trouble-layout, .contact-grid { grid-template-columns: 1fr; }
   .channel-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 22px 0; }
   .channel-item:nth-child(3) { border-left: 0; }
@@ -399,7 +397,7 @@ h1, h2, h3, h4 { color: var(--ink); }
   .hero h1 { font-size: 35px; }
   .hero p { font-size: 15px; }
   .trust-strip { grid-template-columns: 1fr; margin-top: -32px; }
-  .trust-item, .trust-item:nth-child(3), .trust-item:nth-child(4) { border-left: 0; border-top: 0; padding: 16px 18px; }
+  .trust-item { border-left: 0; border-top: 0; padding: 16px 18px; }
   .trust-item + .trust-item { border-top: 1px solid var(--line); }
   .section { margin-top: 36px; }
   .section-title { font-size: 22px; }
